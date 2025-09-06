@@ -1,0 +1,36 @@
+ Tag:
+A tag is a markup instruction used in HTML to define and mark parts of a web page.
+
+Tags are enclosed in angle brackets, like <p>.
+
+Most tags come in pairs — an opening tag (<p>) and a closing tag (</p>).
+
+Example of a tag:
+
+html
+Copy code
+<p>This is a tag</p>
+
+
+
+
+
+Element:
+
+An element is the combination of the opening tag, the content, and the closing tag.
+It represents a complete piece of the page.
+
+Example of an element:
+
+html
+Copy code
+<p>This is an element</p>
+Here:
+
+<p> is the opening tag
+
+This is an element is the content
+
+</p> is the closing tag
+Together, they form an element.
+
